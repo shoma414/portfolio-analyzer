@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-07T21:32:43Z",
-  "updated_uae": "2026-12-08 01:32:32",
+  "updated_utc": "2026-12-07T22:01:45Z",
+  "updated_uae": "2026-12-08 02:01:34",
   "prices": {
-    "ETH": 1452.27,
-    "SUI": 0.59185,
-    "XRP": 0.7913,
-    "BTC": 47617.35,
-    "ADA": 0.13075,
-    "HBAR": 0.050045,
-    "CRO": 0.03514,
+    "ETH": 1450.79,
+    "SUI": 0.59165,
+    "XRP": 0.791,
+    "BTC": 47695.06,
+    "ADA": 0.13063,
+    "HBAR": 0.049645,
+    "CRO": 0.03521,
     "AVAX": 5.648,
-    "SOL": 59.64
+    "SOL": 59.32
   },
   "lots": [
     {
@@ -19,10 +19,10 @@
       "cost_usd": 105355.205074,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -54.8,
+      "current_price": 47695.06,
+      "gain_pct": -54.73,
       "signal": "BUY",
-      "market_value": 451.97
+      "market_value": 452.71
     },
     {
       "coin": "BTC",
@@ -30,10 +30,10 @@
       "cost_usd": 101306.858474,
       "date": "2025-11-07",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -53.0,
+      "current_price": 47695.06,
+      "gain_pct": -52.92,
       "signal": "BUY",
-      "market_value": 235.02
+      "market_value": 235.4
     },
     {
       "coin": "BTC",
@@ -41,10 +41,10 @@
       "cost_usd": 96481.019751,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -50.65,
+      "current_price": 47695.06,
+      "gain_pct": -50.57,
       "signal": "BUY",
-      "market_value": 247.38
+      "market_value": 247.79
     },
     {
       "coin": "BTC",
@@ -52,10 +52,10 @@
       "cost_usd": 98120.020409,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -51.47,
+      "current_price": 47695.06,
+      "gain_pct": -51.39,
       "signal": "BUY",
-      "market_value": 242.65
+      "market_value": 243.04
     },
     {
       "coin": "BTC",
@@ -63,10 +63,10 @@
       "cost_usd": 90887.99322,
       "date": "2025-11-20",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -47.61,
+      "current_price": 47695.06,
+      "gain_pct": -47.52,
       "signal": "BUY",
-      "market_value": 262.6
+      "market_value": 263.03
     },
     {
       "coin": "BTC",
@@ -74,10 +74,10 @@
       "cost_usd": 88261.699913,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -46.05,
+      "current_price": 47695.06,
+      "gain_pct": -45.96,
       "signal": "BUY",
-      "market_value": 270.42
+      "market_value": 270.86
     },
     {
       "coin": "BTC",
@@ -85,10 +85,10 @@
       "cost_usd": 86795.995395,
       "date": "2025-12-01",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -45.14,
+      "current_price": 47695.06,
+      "gain_pct": -45.05,
       "signal": "BUY",
-      "market_value": 274.99
+      "market_value": 275.43
     },
     {
       "coin": "BTC",
@@ -96,10 +96,10 @@
       "cost_usd": 84261.53949,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -43.49,
+      "current_price": 47695.06,
+      "gain_pct": -43.4,
       "signal": "BUY",
-      "market_value": 283.26
+      "market_value": 283.72
     },
     {
       "coin": "BTC",
@@ -107,10 +107,10 @@
       "cost_usd": 80161.792742,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -40.6,
+      "current_price": 47695.06,
+      "gain_pct": -40.5,
       "signal": "BUY",
-      "market_value": 297.7
+      "market_value": 298.18
     },
     {
       "coin": "BTC",
@@ -118,10 +118,10 @@
       "cost_usd": 82589.914946,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -42.34,
+      "current_price": 47695.06,
+      "gain_pct": -42.25,
       "signal": "BUY",
-      "market_value": 288.99
+      "market_value": 289.46
     },
     {
       "coin": "BTC",
@@ -129,10 +129,10 @@
       "cost_usd": 70544.077767,
       "date": "2026-02-05",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -32.5,
+      "current_price": 47695.06,
+      "gain_pct": -32.39,
       "signal": "BUY",
-      "market_value": 338.34
+      "market_value": 338.89
     },
     {
       "coin": "BTC",
@@ -140,10 +140,10 @@
       "cost_usd": 64782.892236,
       "date": "2026-06-05",
       "source": "csv",
-      "current_price": 47617.35,
-      "gain_pct": -26.5,
+      "current_price": 47695.06,
+      "gain_pct": -26.38,
       "signal": "BUY",
-      "market_value": 368.42
+      "market_value": 369.03
     },
     {
       "coin": "ETH",
@@ -151,10 +151,10 @@
       "cost_usd": 3391.428964,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -57.18,
+      "current_price": 1450.79,
+      "gain_pct": -57.22,
       "signal": "BUY",
-      "market_value": 232.04
+      "market_value": 231.81
     },
     {
       "coin": "ETH",
@@ -162,10 +162,10 @@
       "cost_usd": 3536.017878,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -58.93,
+      "current_price": 1450.79,
+      "gain_pct": -58.97,
       "signal": "BUY",
-      "market_value": 205.35
+      "market_value": 205.14
     },
     {
       "coin": "ETH",
@@ -173,10 +173,10 @@
       "cost_usd": 3292.744766,
       "date": "2025-11-07",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -55.89,
+      "current_price": 1450.79,
+      "gain_pct": -55.94,
       "signal": "BUY",
-      "market_value": 220.53
+      "market_value": 220.3
     },
     {
       "coin": "ETH",
@@ -184,10 +184,10 @@
       "cost_usd": 3161.089735,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -54.06,
+      "current_price": 1450.79,
+      "gain_pct": -54.1,
       "signal": "BUY",
-      "market_value": 230.28
+      "market_value": 230.04
     },
     {
       "coin": "ETH",
@@ -195,10 +195,10 @@
       "cost_usd": 3070.4094,
       "date": "2025-11-17",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -52.7,
+      "current_price": 1450.79,
+      "gain_pct": -52.75,
       "signal": "BUY",
-      "market_value": 237.08
+      "market_value": 236.84
     },
     {
       "coin": "ETH",
@@ -206,10 +206,10 @@
       "cost_usd": 2793.62728,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -48.01,
+      "current_price": 1450.79,
+      "gain_pct": -48.07,
       "signal": "BUY",
-      "market_value": 260.57
+      "market_value": 260.3
     },
     {
       "coin": "ETH",
@@ -217,10 +217,10 @@
       "cost_usd": 2796.136325,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -48.06,
+      "current_price": 1450.79,
+      "gain_pct": -48.11,
       "signal": "BUY",
-      "market_value": 260.34
+      "market_value": 260.07
     },
     {
       "coin": "ETH",
@@ -228,10 +228,10 @@
       "cost_usd": 2460.879389,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -40.99,
+      "current_price": 1450.79,
+      "gain_pct": -41.05,
       "signal": "BUY",
-      "market_value": 295.8
+      "market_value": 295.5
     },
     {
       "coin": "ETH",
@@ -239,10 +239,10 @@
       "cost_usd": 2584.394754,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -43.81,
+      "current_price": 1450.79,
+      "gain_pct": -43.86,
       "signal": "BUY",
-      "market_value": 281.66
+      "market_value": 281.38
     },
     {
       "coin": "ETH",
@@ -250,10 +250,10 @@
       "cost_usd": 2237.061308,
       "date": "2026-02-02",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -35.08,
+      "current_price": 1450.79,
+      "gain_pct": -35.15,
       "signal": "BUY",
-      "market_value": 325.4
+      "market_value": 325.07
     },
     {
       "coin": "ETH",
@@ -261,10 +261,10 @@
       "cost_usd": 1810.053459,
       "date": "2026-06-05",
       "source": "csv",
-      "current_price": 1452.27,
-      "gain_pct": -19.77,
+      "current_price": 1450.79,
+      "gain_pct": -19.85,
       "signal": "BUY",
-      "market_value": 402.16
+      "market_value": 401.75
     },
     {
       "coin": "SOL",
@@ -272,10 +272,10 @@
       "cost_usd": 210.342048,
       "date": "2025-02-02",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -71.65,
+      "current_price": 59.32,
+      "gain_pct": -71.8,
       "signal": "BUY",
-      "market_value": 85.8
+      "market_value": 85.34
     },
     {
       "coin": "SOL",
@@ -283,10 +283,10 @@
       "cost_usd": 201.90817,
       "date": "2025-09-25",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -70.46,
+      "current_price": 59.32,
+      "gain_pct": -70.62,
       "signal": "BUY",
-      "market_value": 156.49
+      "market_value": 155.65
     },
     {
       "coin": "SOL",
@@ -294,10 +294,10 @@
       "cost_usd": 181.563992,
       "date": "2025-10-10",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -67.15,
+      "current_price": 59.32,
+      "gain_pct": -67.33,
       "signal": "BUY",
-      "market_value": 160.58
+      "market_value": 159.71
     },
     {
       "coin": "SOL",
@@ -305,10 +305,10 @@
       "cost_usd": 173.080451,
       "date": "2025-11-03",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -65.54,
+      "current_price": 59.32,
+      "gain_pct": -65.73,
       "signal": "BUY",
-      "market_value": 168.45
+      "market_value": 167.54
     },
     {
       "coin": "SOL",
@@ -316,10 +316,10 @@
       "cost_usd": 181.886307,
       "date": "2025-11-03",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -67.21,
+      "current_price": 59.32,
+      "gain_pct": -67.39,
       "signal": "BUY",
-      "market_value": 160.29
+      "market_value": 159.43
     },
     {
       "coin": "SOL",
@@ -327,10 +327,10 @@
       "cost_usd": 154.502194,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -61.4,
+      "current_price": 59.32,
+      "gain_pct": -61.61,
       "signal": "BUY",
-      "market_value": 188.7
+      "market_value": 187.69
     },
     {
       "coin": "SOL",
@@ -338,10 +338,10 @@
       "cost_usd": 164.814156,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -63.81,
+      "current_price": 59.32,
+      "gain_pct": -64.01,
       "signal": "BUY",
-      "market_value": 176.89
+      "market_value": 175.95
     },
     {
       "coin": "SOL",
@@ -349,10 +349,10 @@
       "cost_usd": 145.906165,
       "date": "2025-11-13",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -59.12,
+      "current_price": 59.32,
+      "gain_pct": -59.34,
       "signal": "BUY",
-      "market_value": 199.82
+      "market_value": 198.75
     },
     {
       "coin": "SOL",
@@ -360,10 +360,10 @@
       "cost_usd": 151.794822,
       "date": "2025-11-13",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -60.71,
+      "current_price": 59.32,
+      "gain_pct": -60.92,
       "signal": "BUY",
-      "market_value": 192.07
+      "market_value": 191.04
     },
     {
       "coin": "SOL",
@@ -371,10 +371,10 @@
       "cost_usd": 141.707597,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -57.91,
+      "current_price": 59.32,
+      "gain_pct": -58.14,
       "signal": "BUY",
-      "market_value": 206.25
+      "market_value": 205.14
     },
     {
       "coin": "SOL",
@@ -382,10 +382,10 @@
       "cost_usd": 134.776593,
       "date": "2025-11-17",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -55.75,
+      "current_price": 59.32,
+      "gain_pct": -55.99,
       "signal": "BUY",
-      "market_value": 216.85
+      "market_value": 215.69
     },
     {
       "coin": "SOL",
@@ -393,10 +393,10 @@
       "cost_usd": 128.442939,
       "date": "2025-12-15",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -53.57,
+      "current_price": 59.32,
+      "gain_pct": -53.82,
       "signal": "BUY",
-      "market_value": 233.7
+      "market_value": 232.44
     },
     {
       "coin": "SOL",
@@ -404,10 +404,10 @@
       "cost_usd": 119.521995,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -50.1,
+      "current_price": 59.32,
+      "gain_pct": -50.37,
       "signal": "BUY",
-      "market_value": 244.53
+      "market_value": 243.22
     },
     {
       "coin": "SOL",
@@ -415,10 +415,10 @@
       "cost_usd": 106.136904,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -43.81,
+      "current_price": 59.32,
+      "gain_pct": -44.11,
       "signal": "BUY",
-      "market_value": 275.37
+      "market_value": 273.89
     },
     {
       "coin": "SOL",
@@ -426,10 +426,10 @@
       "cost_usd": 111.86305,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -46.68,
+      "current_price": 59.32,
+      "gain_pct": -46.97,
       "signal": "BUY",
-      "market_value": 261.27
+      "market_value": 259.87
     },
     {
       "coin": "SOL",
@@ -437,10 +437,10 @@
       "cost_usd": 93.729774,
       "date": "2026-02-04",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -36.37,
+      "current_price": 59.32,
+      "gain_pct": -36.71,
       "signal": "BUY",
-      "market_value": 311.82
+      "market_value": 310.15
     },
     {
       "coin": "SOL",
@@ -448,10 +448,10 @@
       "cost_usd": 80.502864,
       "date": "2026-02-13",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -25.92,
+      "current_price": 59.32,
+      "gain_pct": -26.31,
       "signal": "BUY",
-      "market_value": 196.25
+      "market_value": 195.19
     },
     {
       "coin": "SOL",
@@ -459,10 +459,10 @@
       "cost_usd": 71.139401,
       "date": "2026-06-05",
       "source": "csv",
-      "current_price": 59.64,
-      "gain_pct": -16.16,
+      "current_price": 59.32,
+      "gain_pct": -16.61,
       "signal": "BUY",
-      "market_value": 410.84
+      "market_value": 408.64
     },
     {
       "coin": "XRP",
@@ -470,10 +470,10 @@
       "cost_usd": 2.827456,
       "date": "2025-09-25",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -72.01,
+      "current_price": 0.791,
+      "gain_pct": -72.02,
       "signal": "BUY",
-      "market_value": 151.65
+      "market_value": 151.59
     },
     {
       "coin": "XRP",
@@ -481,10 +481,10 @@
       "cost_usd": 1.73487,
       "date": "2025-10-10",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -54.39,
+      "current_price": 0.791,
+      "gain_pct": -54.41,
       "signal": "BUY",
-      "market_value": 228.06
+      "market_value": 227.97
     },
     {
       "coin": "XRP",
@@ -492,10 +492,10 @@
       "cost_usd": 2.636561,
       "date": "2025-10-10",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -69.99,
+      "current_price": 0.791,
+      "gain_pct": -70.0,
       "signal": "BUY",
-      "market_value": 150.06
+      "market_value": 150.01
     },
     {
       "coin": "XRP",
@@ -503,10 +503,10 @@
       "cost_usd": 2.18265,
       "date": "2025-11-17",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -63.75,
+      "current_price": 0.791,
+      "gain_pct": -63.76,
       "signal": "BUY",
-      "market_value": 181.72
+      "market_value": 181.65
     },
     {
       "coin": "XRP",
@@ -514,10 +514,10 @@
       "cost_usd": 1.982357,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -60.08,
+      "current_price": 0.791,
+      "gain_pct": -60.1,
       "signal": "BUY",
-      "market_value": 199.59
+      "market_value": 199.51
     },
     {
       "coin": "XRP",
@@ -525,10 +525,10 @@
       "cost_usd": 1.985865,
       "date": "2025-12-15",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -60.15,
+      "current_price": 0.791,
+      "gain_pct": -60.17,
       "signal": "BUY",
-      "market_value": 199.73
+      "market_value": 199.65
     },
     {
       "coin": "XRP",
@@ -536,10 +536,10 @@
       "cost_usd": 1.911995,
       "date": "2025-12-18",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -58.61,
+      "current_price": 0.791,
+      "gain_pct": -58.63,
       "signal": "BUY",
-      "market_value": 206.93
+      "market_value": 206.85
     },
     {
       "coin": "XRP",
@@ -547,10 +547,10 @@
       "cost_usd": 1.808279,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -56.24,
+      "current_price": 0.791,
+      "gain_pct": -56.26,
       "signal": "BUY",
-      "market_value": 218.8
+      "market_value": 218.72
     },
     {
       "coin": "XRP",
@@ -558,10 +558,10 @@
       "cost_usd": 1.623685,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -51.27,
+      "current_price": 0.791,
+      "gain_pct": -51.28,
       "signal": "BUY",
-      "market_value": 244.28
+      "market_value": 244.18
     },
     {
       "coin": "XRP",
@@ -569,10 +569,10 @@
       "cost_usd": 1.689247,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -53.16,
+      "current_price": 0.791,
+      "gain_pct": -53.17,
       "signal": "BUY",
-      "market_value": 234.8
+      "market_value": 234.71
     },
     {
       "coin": "XRP",
@@ -580,10 +580,10 @@
       "cost_usd": 1.393263,
       "date": "2026-02-05",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -43.21,
+      "current_price": 0.791,
+      "gain_pct": -43.23,
       "signal": "BUY",
-      "market_value": 153.88
+      "market_value": 153.82
     },
     {
       "coin": "XRP",
@@ -591,10 +591,10 @@
       "cost_usd": 1.492398,
       "date": "2026-02-05",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -46.98,
+      "current_price": 0.791,
+      "gain_pct": -47.0,
       "signal": "BUY",
-      "market_value": 265.77
+      "market_value": 265.67
     },
     {
       "coin": "XRP",
@@ -602,10 +602,10 @@
       "cost_usd": 1.203306,
       "date": "2026-06-05",
       "source": "csv",
-      "current_price": 0.7913,
-      "gain_pct": -34.24,
+      "current_price": 0.791,
+      "gain_pct": -34.26,
       "signal": "BUY",
-      "market_value": 329.62
+      "market_value": 329.49
     },
     {
       "coin": "SUI",
@@ -613,10 +613,10 @@
       "cost_usd": 2.429154,
       "date": "2025-10-17",
       "source": "csv",
-      "current_price": 0.59185,
+      "current_price": 0.59165,
       "gain_pct": -75.64,
       "signal": "BUY",
-      "market_value": 121.82
+      "market_value": 121.78
     },
     {
       "coin": "SUI",
@@ -624,10 +624,10 @@
       "cost_usd": 2.230759,
       "date": "2025-11-03",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -73.47,
+      "current_price": 0.59165,
+      "gain_pct": -73.48,
       "signal": "BUY",
-      "market_value": 132.66
+      "market_value": 132.61
     },
     {
       "coin": "SUI",
@@ -635,10 +635,10 @@
       "cost_usd": 2.334845,
       "date": "2025-11-03",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -74.65,
+      "current_price": 0.59165,
+      "gain_pct": -74.66,
       "signal": "BUY",
-      "market_value": 126.74
+      "market_value": 126.7
     },
     {
       "coin": "SUI",
@@ -646,10 +646,10 @@
       "cost_usd": 2.030102,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -70.85,
+      "current_price": 0.59165,
+      "gain_pct": -70.86,
       "signal": "BUY",
-      "market_value": 145.77
+      "market_value": 145.72
     },
     {
       "coin": "SUI",
@@ -657,10 +657,10 @@
       "cost_usd": 2.05145,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -71.15,
+      "current_price": 0.59165,
+      "gain_pct": -71.16,
       "signal": "BUY",
-      "market_value": 144.25
+      "market_value": 144.2
     },
     {
       "coin": "SUI",
@@ -668,10 +668,10 @@
       "cost_usd": 2.118545,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -72.06,
+      "current_price": 0.59165,
+      "gain_pct": -72.07,
       "signal": "BUY",
-      "market_value": 139.68
+      "market_value": 139.64
     },
     {
       "coin": "SUI",
@@ -679,10 +679,10 @@
       "cost_usd": 2.00879,
       "date": "2025-11-13",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -70.54,
+      "current_price": 0.59165,
+      "gain_pct": -70.55,
       "signal": "BUY",
-      "market_value": 147.32
+      "market_value": 147.27
     },
     {
       "coin": "SUI",
@@ -690,10 +690,10 @@
       "cost_usd": 1.911483,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -69.04,
+      "current_price": 0.59165,
+      "gain_pct": -69.05,
       "signal": "BUY",
-      "market_value": 154.81
+      "market_value": 154.76
     },
     {
       "coin": "SUI",
@@ -701,10 +701,10 @@
       "cost_usd": 1.770822,
       "date": "2025-11-16",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -66.58,
+      "current_price": 0.59165,
+      "gain_pct": -66.59,
       "signal": "BUY",
-      "market_value": 167.53
+      "market_value": 167.47
     },
     {
       "coin": "SUI",
@@ -712,10 +712,10 @@
       "cost_usd": 1.464983,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -59.6,
+      "current_price": 0.59165,
+      "gain_pct": -59.61,
       "signal": "BUY",
-      "market_value": 202.0
+      "market_value": 201.93
     },
     {
       "coin": "SUI",
@@ -723,10 +723,10 @@
       "cost_usd": 1.57694,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -62.47,
+      "current_price": 0.59165,
+      "gain_pct": -62.48,
       "signal": "BUY",
-      "market_value": 188.12
+      "market_value": 188.06
     },
     {
       "coin": "SUI",
@@ -734,10 +734,10 @@
       "cost_usd": 1.354398,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -56.3,
+      "current_price": 0.59165,
+      "gain_pct": -56.32,
       "signal": "BUY",
-      "market_value": 219.03
+      "market_value": 218.96
     },
     {
       "coin": "SUI",
@@ -745,10 +745,10 @@
       "cost_usd": 0.962745,
       "date": "2026-02-13",
       "source": "csv",
-      "current_price": 0.59185,
-      "gain_pct": -38.52,
+      "current_price": 0.59165,
+      "gain_pct": -38.55,
       "signal": "BUY",
-      "market_value": 166.56
+      "market_value": 166.5
     },
     {
       "coin": "CRO",
@@ -756,10 +756,10 @@
       "cost_usd": 0.089428,
       "date": "2025-10-10",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -60.71,
+      "current_price": 0.03521,
+      "gain_pct": -60.63,
       "signal": "BUY",
-      "market_value": 178.38
+      "market_value": 178.74
     },
     {
       "coin": "CRO",
@@ -767,10 +767,10 @@
       "cost_usd": 0.131265,
       "date": "2025-11-03",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -73.23,
+      "current_price": 0.03521,
+      "gain_pct": -73.18,
       "signal": "BUY",
-      "market_value": 121.53
+      "market_value": 121.77
     },
     {
       "coin": "CRO",
@@ -778,10 +778,10 @@
       "cost_usd": 0.120187,
       "date": "2025-11-04",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -70.76,
+      "current_price": 0.03521,
+      "gain_pct": -70.7,
       "signal": "BUY",
-      "market_value": 132.73
+      "market_value": 132.99
     },
     {
       "coin": "CRO",
@@ -789,10 +789,10 @@
       "cost_usd": 0.118108,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -70.25,
+      "current_price": 0.03521,
+      "gain_pct": -70.19,
       "signal": "BUY",
-      "market_value": 135.4
+      "market_value": 135.67
     },
     {
       "coin": "CRO",
@@ -800,10 +800,10 @@
       "cost_usd": 0.111926,
       "date": "2025-11-16",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -68.6,
+      "current_price": 0.03521,
+      "gain_pct": -68.54,
       "signal": "BUY",
-      "market_value": 142.88
+      "market_value": 143.16
     },
     {
       "coin": "CRO",
@@ -811,10 +811,10 @@
       "cost_usd": 0.108172,
       "date": "2025-11-17",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -67.51,
+      "current_price": 0.03521,
+      "gain_pct": -67.45,
       "signal": "BUY",
-      "market_value": 147.84
+      "market_value": 148.13
     },
     {
       "coin": "CRO",
@@ -822,10 +822,10 @@
       "cost_usd": 0.100113,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -64.9,
+      "current_price": 0.03521,
+      "gain_pct": -64.83,
       "signal": "BUY",
-      "market_value": 159.74
+      "market_value": 160.05
     },
     {
       "coin": "CRO",
@@ -833,10 +833,10 @@
       "cost_usd": 0.098003,
       "date": "2025-12-15",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -64.14,
+      "current_price": 0.03521,
+      "gain_pct": -64.07,
       "signal": "BUY",
-      "market_value": 163.18
+      "market_value": 163.5
     },
     {
       "coin": "CRO",
@@ -844,10 +844,10 @@
       "cost_usd": 0.096764,
       "date": "2025-12-16",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -63.68,
+      "current_price": 0.03521,
+      "gain_pct": -63.61,
       "signal": "BUY",
-      "market_value": 164.86
+      "market_value": 165.19
     },
     {
       "coin": "CRO",
@@ -855,10 +855,10 @@
       "cost_usd": 0.091022,
       "date": "2026-01-29",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -61.39,
+      "current_price": 0.03521,
+      "gain_pct": -61.32,
       "signal": "BUY",
-      "market_value": 175.26
+      "market_value": 175.61
     },
     {
       "coin": "CRO",
@@ -866,10 +866,10 @@
       "cost_usd": 0.082836,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 0.03514,
-      "gain_pct": -57.58,
+      "current_price": 0.03521,
+      "gain_pct": -57.49,
       "signal": "BUY",
-      "market_value": 193.03
+      "market_value": 193.41
     },
     {
       "coin": "HBAR",
@@ -877,10 +877,10 @@
       "cost_usd": 0.167556,
       "date": "2025-11-07",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -70.13,
+      "current_price": 0.049645,
+      "gain_pct": -70.37,
       "signal": "BUY",
-      "market_value": 149.34
+      "market_value": 148.14
     },
     {
       "coin": "HBAR",
@@ -888,10 +888,10 @@
       "cost_usd": 0.156084,
       "date": "2025-11-16",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -67.94,
+      "current_price": 0.049645,
+      "gain_pct": -68.19,
       "signal": "BUY",
-      "market_value": 160.71
+      "market_value": 159.43
     },
     {
       "coin": "HBAR",
@@ -899,10 +899,10 @@
       "cost_usd": 0.133326,
       "date": "2025-11-21",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -62.46,
+      "current_price": 0.049645,
+      "gain_pct": -62.76,
       "signal": "BUY",
-      "market_value": 243.98
+      "market_value": 242.03
     },
     {
       "coin": "HBAR",
@@ -910,10 +910,10 @@
       "cost_usd": 0.123409,
       "date": "2025-12-14",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -59.45,
+      "current_price": 0.049645,
+      "gain_pct": -59.77,
       "signal": "BUY",
-      "market_value": 203.23
+      "market_value": 201.61
     },
     {
       "coin": "HBAR",
@@ -921,10 +921,10 @@
       "cost_usd": 0.105051,
       "date": "2026-01-29",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -52.36,
+      "current_price": 0.049645,
+      "gain_pct": -52.74,
       "signal": "BUY",
-      "market_value": 238.19
+      "market_value": 236.29
     },
     {
       "coin": "HBAR",
@@ -932,10 +932,10 @@
       "cost_usd": 0.095368,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 0.050045,
-      "gain_pct": -47.52,
+      "current_price": 0.049645,
+      "gain_pct": -47.94,
       "signal": "BUY",
-      "market_value": 263.03
+      "market_value": 260.93
     },
     {
       "coin": "ADA",
@@ -943,10 +943,10 @@
       "cost_usd": 0.535533,
       "date": "2025-11-14",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -75.59,
+      "current_price": 0.13063,
+      "gain_pct": -75.61,
       "signal": "BUY",
-      "market_value": 122.07
+      "market_value": 121.96
     },
     {
       "coin": "ADA",
@@ -954,10 +954,10 @@
       "cost_usd": 0.497789,
       "date": "2025-11-16",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -73.73,
+      "current_price": 0.13063,
+      "gain_pct": -73.76,
       "signal": "BUY",
-      "market_value": 131.66
+      "market_value": 131.54
     },
     {
       "coin": "ADA",
@@ -965,10 +965,10 @@
       "cost_usd": 0.460799,
       "date": "2025-11-19",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -71.63,
+      "current_price": 0.13063,
+      "gain_pct": -71.65,
       "signal": "BUY",
-      "market_value": 142.22
+      "market_value": 142.09
     },
     {
       "coin": "ADA",
@@ -976,10 +976,10 @@
       "cost_usd": 0.390148,
       "date": "2025-12-01",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -66.49,
+      "current_price": 0.13063,
+      "gain_pct": -66.52,
       "signal": "BUY",
-      "market_value": 167.98
+      "market_value": 167.83
     },
     {
       "coin": "ADA",
@@ -987,10 +987,10 @@
       "cost_usd": 0.336616,
       "date": "2026-01-30",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -61.16,
+      "current_price": 0.13063,
+      "gain_pct": -61.19,
       "signal": "BUY",
-      "market_value": 194.69
+      "market_value": 194.51
     },
     {
       "coin": "ADA",
@@ -998,10 +998,10 @@
       "cost_usd": 0.306362,
       "date": "2026-01-31",
       "source": "csv",
-      "current_price": 0.13075,
-      "gain_pct": -57.32,
+      "current_price": 0.13063,
+      "gain_pct": -57.36,
       "signal": "BUY",
-      "market_value": 213.92
+      "market_value": 213.72
     },
     {
       "coin": "AVAX",
